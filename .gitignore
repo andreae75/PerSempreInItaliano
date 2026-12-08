@@ -12,3 +12,4 @@ tools/lavoro_*.json
 tools/nuove_traduzioni.json
 tools/nuovi_dialoghi.json
 tools/da_rivedere.json
+tools/*.json.prima
